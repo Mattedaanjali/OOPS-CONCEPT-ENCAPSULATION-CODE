@@ -1,0 +1,25 @@
+class students:
+  def __init__(self, name , branch, score, result):
+      self. name = name
+      self._branch = branch 
+      self.__score = score
+      self.__result = result
+  def show(self):
+      print(self.name)
+      print(self._branch)
+      print(self.__score)
+      print(self.__result)
+
+  #def get_score(self):
+      #print(self.__score)
+  def get_result(self):
+      print(self.__result)
+
+  def set_result(self, result2):
+      self.__result = result2
+s = students("anjali", "MCA", 90, "passed")
+#show()
+#s.get_score()
+#s.get_result()
+s.set_result("failed")
+s.show()
